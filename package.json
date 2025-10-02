@@ -1,0 +1,25 @@
+{
+  "name": "n8n-code-reviewer",
+  "version": "0.1.0",
+  "description": "Minimal TypeScript project scaffold for n8n code reviewer",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "eslint . --ext .ts",
+    "prepare": "npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.4.2",
+    "ts-node": "^10.9.1",
+    "eslint": "^8.48.0",
+    "@typescript-eslint/parser": "^6.9.0",
+  "@typescript-eslint/eslint-plugin": "^6.9.0",
+  "@types/node": "^20.7.2"
+  }
+}
